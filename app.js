@@ -1,5 +1,9 @@
 // Sunday liturgy builder: page logic
 {
+  // If a file is missing or an old copy was cached, say so instead of half-working
+  if (!window.COLLECTS || !window.LECTIONARY || !window.OFFERTORY || !window.PRAYERS || !window.Liturgy || !window.Liturgy.orderFor) {
+    const w = document.getElementById('mlb-stale'); if (w) w.hidden = false;
+  }
   const C = window.COLLECTS, LECT = window.LECTIONARY || {}, L = window.Liturgy, $ = id => document.getElementById('mlb-' + id);
   const FIELDS = ['celebrant1', 'celebrant2', 'preacher', 'reader'];
   const SEASON = k =>
@@ -73,12 +77,12 @@
   // ---- Comfortable Words ----
   const CWL = [['Come to me, all who labor and are heavy laden…', 'Matthew 11:28'], ['God so loved the world…', 'John 3:16'],
     ['The saying is trustworthy and deserving of full acceptance…', '1 Timothy 1:15'], ['If anyone sins, we have an advocate with the Father…', '1 John 2:1-2']];
-  $('cw').innerHTML = CWL.map(([t, r], i) => `<label><input type="checkbox" id="mlb-cw${i}" checked><span><b>${esc(r)}</b>  ${esc(t)}</span></label>`).join('');
+  $('cw').innerHTML = CWL.map(([t, r], i) => `<label><input type="checkbox" id="mlb-cw${i}"><span><b>${esc(r)}</b>  ${esc(t)}</span></label>`).join('');
   const cwChosen = () => CWL.map((_, i) => i).filter(i => $('cw' + i).checked);
 
   // ---- Offertory sentence ----
   const OFF = window.OFFERTORY || [];
-  $('off').innerHTML = '<option value="">Celebrant’s choice (link to our list)</option>' +
+  $('off').innerHTML = '<option value="">Not chosen yet (prints a link to our offertory list)</option>' +
     OFF.map(([t, r], i) => `<option value="${i}">${esc(r)}: ${esc(t.length > 70 ? t.slice(0, 70) + '…' : t)}</option>`).join('');
   const offText = () => { const i = $('off').value; $('offText').textContent = i === '' ? '' : OFF[+i][0] + ' (' + OFF[+i][1] + ')'; };
   $('off').addEventListener('change', offText);
@@ -163,8 +167,7 @@
     key: sel.value, order: $('order').value, preface: $('preface').value, kyrie: $('kyrie').value,
     comfortable: cwChosen(), offertory: offChosen(), extraPrayers: chosen.map(id => PRmap[id]), extraPlace: $('pplace').value,
     ot: $('ot').value, ps: $('ps').value, nt: $('nt').value, gospel: $('gospel').value,
-    celebrant1: $('celebrant1').value, celebrant2: $('celebrant2').value, preacher: $('preacher').value, reader: $('reader').value,
-    songs: Object.fromEntries(['processional', 'worship1', 'worship2', 'gospel', 'offertory', 'communion', 'benediction'].map(k => [k, $('song-' + k).value])) });
+    celebrant1: $('celebrant1').value, celebrant2: $('celebrant2').value, preacher: $('preacher').value, reader: $('reader').value });
 
   FIELDS.forEach(id => { $(id).value = store.get(id); $(id).addEventListener('input', () => { store.set(id, $(id).value); preview(); }); });
   $('date').value = nextSunday();

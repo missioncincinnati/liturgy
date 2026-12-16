@@ -10,3 +10,5 @@ data/prayers.js       Occasional prayers and collects for special days from the 
 
 To change the wording of the liturgy, edit liturgy.js.
 To update the site, upload the changed file to the GitHub repository; the site refreshes in a minute or two.
+After changing any file, also change the ?v= number on the script lines near the bottom of index.html
+(for example ?v=20261216b to ?v=20270105) and upload index.html too, so browsers fetch the new copy instead of an old saved one.

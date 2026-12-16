@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sunday liturgy builder | The Mission Cincinnati</title>
 <meta name="robots" content="noindex">
+<meta http-equiv="Cache-Control" content="no-cache">
 <style>
 html,body{margin:0;background:#fbfaf7}
 .site{background:#0a3f94;color:#fff;font:600 15px/1.2 Inter,system-ui,sans-serif;padding:18px 20px}
@@ -96,6 +97,7 @@ html,body{margin:0;background:#fbfaf7}
 <body>
 <header class="site"><div><a href="https://www.missioncincinnati.org">The Mission Cincinnati</a><span>Staff tools</span></div></header>
 <div class="wrapper">
+<p id="mlb-stale" hidden style="max-width:1120px;margin:0 auto 20px;padding:12px 16px;border-radius:8px;background:#fff3cd;border:1px solid #e0c36a;font:600 15px/1.4 Inter,sans-serif;color:#5c4400">Part of this page didn’t load or is out of date. Please refresh the page (Ctrl+Shift+R, or Cmd+Shift+R on a Mac).</p>
 <div id="mlb-root">
   <div class="head">
     <div>
@@ -132,6 +134,16 @@ html,body{margin:0;background:#fbfaf7}
           <div class="gap"><label for="mlb-collect">Collect of the day (edit if needed)</label><textarea id="mlb-collect" rows="5"></textarea></div>
         </fieldset>
         <fieldset>
+          <legend>People</legend>
+          <div class="row">
+            <div><label for="mlb-celebrant1">Celebrant 1</label><input id="mlb-celebrant1"></div>
+            <div><label for="mlb-celebrant2">Celebrant 2</label><input id="mlb-celebrant2"></div>
+            <div><label for="mlb-preacher">Preacher</label><input id="mlb-preacher"></div>
+            <div><label for="mlb-reader">Reader</label><input id="mlb-reader"></div>
+          </div>
+          <p class="note">Names are remembered in this browser. Anything left blank prints as a {{placeholder}}.</p>
+        </fieldset>
+        <fieldset>
           <legend>Scripture</legend>
           <p class="note" id="mlb-lectNote" style="margin:-6px 0 12px"></p>
           <div class="row">
@@ -143,7 +155,7 @@ html,body{margin:0;background:#fbfaf7}
         </fieldset>
         <fieldset>
           <legend>Comfortable Words</legend>
-          <p class="note" style="margin:-6px 0 12px">Tick the sentences the celebrant will say. Untick all four to leave the Comfortable Words out.</p>
+          <p class="note" style="margin:-6px 0 12px">Tick the sentences the celebrant will say. With none ticked, the Comfortable Words are left out.</p>
           <div class="checks" id="mlb-cw"></div>
         </fieldset>
         <fieldset>
@@ -161,29 +173,6 @@ html,body{margin:0;background:#fbfaf7}
           </div>
           <div class="chips" id="mlb-psel"></div>
           <div class="plist" id="mlb-plist"></div>
-        </fieldset>
-        <fieldset>
-          <legend>Songs</legend>
-          <p class="note" style="margin:-6px 0 12px">Optional. Every song slot is always printed; a title here is added next to it.</p>
-          <div class="row">
-            <div><label for="mlb-song-processional">Processional</label><input id="mlb-song-processional"></div>
-            <div><label for="mlb-song-worship1">Worship 1</label><input id="mlb-song-worship1"></div>
-            <div><label for="mlb-song-worship2">Worship 2</label><input id="mlb-song-worship2"></div>
-            <div><label for="mlb-song-gospel">Gospel procession</label><input id="mlb-song-gospel"></div>
-            <div><label for="mlb-song-offertory">Offertory</label><input id="mlb-song-offertory"></div>
-            <div><label for="mlb-song-communion">Communion</label><input id="mlb-song-communion"></div>
-            <div><label for="mlb-song-benediction">Benediction</label><input id="mlb-song-benediction"></div>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>People</legend>
-          <div class="row">
-            <div><label for="mlb-celebrant1">Celebrant 1</label><input id="mlb-celebrant1"></div>
-            <div><label for="mlb-celebrant2">Celebrant 2</label><input id="mlb-celebrant2"></div>
-            <div><label for="mlb-preacher">Preacher</label><input id="mlb-preacher"></div>
-            <div><label for="mlb-reader">Reader</label><input id="mlb-reader"></div>
-          </div>
-          <p class="note">Names are remembered in this browser. Anything left blank prints as a {{placeholder}}.</p>
         </fieldset>
       </form>
       <aside class="card" aria-live="polite">
@@ -228,13 +217,13 @@ html,body{margin:0;background:#fbfaf7}
   </section>
 </div>
 </div>
-<script src="data/collects.js"></script>
-<script src="data/lectionary.js"></script>
-<script src="data/offertory.js"></script>
-<script src="data/prayers.js"></script>
-<script src="liturgy.js"></script>
+<script src="data/collects.js?v=20261216b"></script>
+<script src="data/lectionary.js?v=20261216b"></script>
+<script src="data/offertory.js?v=20261216b"></script>
+<script src="data/prayers.js?v=20261216b"></script>
+<script src="liturgy.js?v=20261216b"></script>
 <script src="https://cdn.jsdelivr.net/npm/docx@9.8.1/dist/index.iife.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=20261216b"></script>
 </body>
 </html>
