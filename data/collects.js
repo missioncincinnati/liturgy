@@ -1,4 +1,4 @@
-// Collects of the Christian Year, 2019 Book of Common Prayer (ACNA)
+// Collects of the Christian Year and Holy Days, 2019 Book of Common Prayer (ACNA)
 window.COLLECTS = {
  "adv1": {
   "name": "The First Sunday in Advent",
@@ -30,7 +30,8 @@ window.COLLECTS = {
  },
  "holyName": {
   "name": "The Circumcision and Holy Name of Our Lord Jesus Christ",
-  "text": "Almighty God, your blessed Son fulfilled the covenant of circumcision for our sake, and was given the Name that is above every name: Give us grace faithfully to bear his Name, and to worship him with pure hearts according to the New Covenant; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever."
+  "text": "Almighty God, your blessed Son fulfilled the covenant of circumcision for our sake, and was given the Name that is above every name: Give us grace faithfully to bear his Name, and to worship him with pure hearts according to the New Covenant; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever.",
+  "date": "January 1"
  },
  "christmas2": {
   "name": "The Second Sunday of Christmas",
@@ -74,7 +75,8 @@ window.COLLECTS = {
  },
  "presentation": {
   "name": "The Presentation of Christ in the Temple",
-  "text": "Almighty and everliving God, we humbly pray that, as your only-begotten Son was this day presented in the temple in the substance of our flesh, so we may be presented to you with pure and clean hearts by Jesus Christ our Lord; who lives and reigns with you and the Holy Spirit, one God, now and for ever."
+  "text": "Almighty and everliving God, we humbly pray that, as your only-begotten Son was this day presented in the temple in the substance of our flesh, so we may be presented to you with pure and clean hearts by Jesus Christ our Lord; who lives and reigns with you and the Holy Spirit, one God, now and for ever.",
+  "date": "February 2"
  },
  "worldMission": {
   "name": "The Second to Last Sunday of Epiphany: World Mission Sunday",
@@ -274,7 +276,8 @@ window.COLLECTS = {
  },
  "allSaints": {
   "name": "All Saints' Day",
-  "text": "Almighty God, you have knit together your elect in one communion and fellowship in the mystical Body of your Son: Give us grace so to follow your blessed saints in all virtuous and godly living, that we may come to those ineffable joys that you have prepared for those who truly love you; through Jesus Christ our Lord, who with you and the Holy Spirit lives and reigns, one God, in glory everlasting."
+  "text": "Almighty God, you have knit together your elect in one communion and fellowship in the mystical Body of your Son: Give us grace so to follow your blessed saints in all virtuous and godly living, that we may come to those ineffable joys that you have prepared for those who truly love you; through Jesus Christ our Lord, who with you and the Holy Spirit lives and reigns, one God, in glory everlasting.",
+  "date": "November 1"
  },
  "proper26": {
   "name": "Proper 26",
@@ -291,5 +294,140 @@ window.COLLECTS = {
  "proper29": {
   "name": "Proper 29: Christ the King",
   "text": "Almighty and everlasting God, whose will it is to restore all things in your well-beloved Son, the King of kings and Lord of lords: Mercifully grant that the peoples of the earth, divided and enslaved by sin, may be freed and brought together under his most gracious rule; who lives and reigns with you and the Holy Spirit, one God, now and for ever."
+ },
+ "hd_andrew": {
+  "name": "Saint Andrew",
+  "text": "Almighty God, you gave such grace to your apostle Andrew that he readily obeyed the call of your Son Jesus Christ, and brought his brother with him: Give us, who are called by your holy Word, grace to follow him without delay, and to bring those near to us into his gracious presence; who lives and reigns with you and the Holy Spirit, one God, now and for ever.",
+  "date": "November 30"
+ },
+ "hd_thomas": {
+  "name": "Saint Thomas",
+  "text": "Everliving God, you strengthened your apostle Thomas with firm and certain faith in your Son’s resurrection: Grant us so perfectly and without doubt to believe in Jesus Christ, our Lord and our God, that our faith may never be found wanting in your sight; through him who lives and reigns with you and the Holy Spirit, one God, now and for ever.",
+  "date": "December 21"
+ },
+ "hd_stephen": {
+  "name": "Saint Stephen, Deacon and Martyr",
+  "text": "O Glorious Lord, your servant Stephen looked up to heaven and prayed for his persecutors: Grant that in all our sufferings here upon earth we may love and forgive our enemies, looking steadfastly to Jesus Christ our Lord, who sits at your right hand and intercedes for us; and who lives and reigns with you and the Holy Spirit, one God, now and for ever.",
+  "date": "December 26"
+ },
+ "hd_john": {
+  "name": "Saint John, Apostle and Evangelist",
+  "text": "Shed upon your Church, O Lord, the brightness of your light; that we, being illumined by the teaching of your apostle and evangelist John, may so walk in the light of your truth, that at length we may attain to the fullness of eternal life; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever.",
+  "date": "December 27"
+ },
+ "hd_innocents": {
+  "name": "The Holy Innocents",
+  "text": "Almighty God, out of the mouths of children you manifest your truth, and by the death of the Holy Innocents at the hands of evil tyrants you show your strength in our weakness: We ask you to mortify all that is evil within us, and so strengthen us by your grace, that we may glorify your holy Name by the innocence of our lives and the constancy of our faith even unto death; through Jesus Christ our Lord, who died for us and now lives with you and the Holy Spirit, world without end.",
+  "date": "December 28"
+ },
+ "hd_peter": {
+  "name": "The Confession of Saint Peter",
+  "text": "Almighty Father, who inspired Simon Peter, first among the apostles, to confess Jesus as Messiah and Son of the living God: Keep your Church steadfast upon the rock of this faith, that in unity and peace we may proclaim the one truth and follow the one Lord, our Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, now and for ever.",
+  "date": "January 18"
+ },
+ "hd_paul": {
+  "name": "The Conversion of Saint Paul",
+  "text": "O God, by the preaching of your apostle Paul you have caused the light of the Gospel to shine throughout the world: Grant, we pray, that having his wonderful conversion in remembrance, we may show ourselves thankful to you by following his holy teaching; through Jesus Christ our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever.",
+  "date": "January 25"
+ },
+ "hd_matthias": {
+  "name": "Saint Matthias",
+  "text": "Almighty God, who in the place of Judas chose your faithful servant Matthias to be numbered among the Twelve: Grant that your Church, being delivered from false apostles, may always be guided and governed by faithful and true pastors; through Jesus Christ our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever.",
+  "date": "February 24"
+ },
+ "hd_joseph": {
+  "name": "Saint Joseph",
+  "text": "O God, who from the family of your servant David raised up Joseph to be the guardian of your incarnate Son and the husband of his virgin mother: Give us grace to imitate his uprightness of life and his obedience to your commands; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever.",
+  "date": "March 19"
+ },
+ "hd_annunciation": {
+  "name": "The Annunciation",
+  "text": "Pour your grace into our hearts, O Lord, that we who have known the incarnation of your Son Jesus Christ, announced by an angel to the Virgin Mary, may by his Cross and passion be brought to the glory of his resurrection; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever.",
+  "date": "March 25"
+ },
+ "hd_mark": {
+  "name": "Saint Mark",
+  "text": "Almighty God, by the hand of Mark the evangelist you have given to your Church the Gospel of Jesus Christ: We thank you for his witness, and pray that you will give us grace to know the truth, and not to be carried about by every wind of false doctrine, that we may know Jesus Christ as our Lord and Savior; who lives and reigns with you and the Holy Spirit, one God, for ever and ever.",
+  "date": "April 25"
+ },
+ "hd_philipJames": {
+  "name": "Saint Philip and Saint James",
+  "text": "Almighty God, you gave to your apostles Philip and James the grace and strength to bear witness to Jesus as the way, the truth, and the life: Grant that we, being mindful of their victory of faith, may glorify in life and death the Name of our Lord Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, now and for ever.",
+  "date": "May 1"
+ },
+ "hd_visitation": {
+  "name": "The Visitation",
+  "text": "Almighty God, by whose grace Elizabeth rejoiced with the blessed Virgin Mary and greeted her as the mother of the Lord: Look with favor on your lowly servants, that, with Mary, we may magnify your holy Name and rejoice to acclaim her Son as our Savior; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever.",
+  "date": "May 31"
+ },
+ "hd_barnabas": {
+  "name": "Saint Barnabas",
+  "text": "Grant, O God, that we may follow the example of your faithful servant Barnabas, who, seeking not his own renown but the well-being of your Church, gave generously of his life and substance for the relief of the poor, and went forth courageously in mission for the spread of the Gospel; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever.",
+  "date": "June 11"
+ },
+ "hd_johnBaptist": {
+  "name": "The Nativity of Saint John the Baptist",
+  "text": "Almighty God, by whose providence your servant John the Baptist was wonderfully born, and sent to prepare the way of your Son our Savior by preaching repentance: Make us so to follow his teaching and holy life, that we may truly repent, boldly rebuke vice, patiently suffer for the sake of truth, and proclaim the coming of Jesus Christ our Lord; who lives and reigns with you and the Holy Spirit, one God, for ever and ever.",
+  "date": "June 24"
+ },
+ "hd_peterPaul": {
+  "name": "Saint Peter and Saint Paul",
+  "text": "Almighty God, whose blessed apostles Peter and Paul glorified you by their martyrdom: Grant that your Church, instructed by their teaching and example, and knit together in unity by your Spirit, may ever stand firm upon the one foundation, which is Jesus Christ our Lord; who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever.",
+  "date": "June 29"
+ },
+ "hd_maryMagdalene": {
+  "name": "Saint Mary Magdalene",
+  "text": "Almighty God, whose blessed Son restored Mary Magdalene to health of body and of mind, and called her to be a witness of his resurrection: Mercifully grant that, by your grace, we may be healed from all our infirmities and know you in the power of his unending life; who with you and the Holy Spirit lives and reigns, one God, now and for ever.",
+  "date": "July 22"
+ },
+ "hd_james": {
+  "name": "Saint James",
+  "text": "O gracious God, your servant and apostle James was first among the Twelve to suffer martyrdom for the Name of Jesus Christ: Pour out upon the leaders of your Church that spirit of self-denying service, by which they may have true authority among your people; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever.",
+  "date": "July 25"
+ },
+ "hd_transfiguration": {
+  "name": "The Transfiguration",
+  "text": "O God, who on the holy mount revealed to chosen witnesses your well-beloved Son, wonderfully transfigured, in raiment white and glistening: Mercifully grant that we, being delivered from the disquietude of this world, may by faith behold the King in his beauty; who with you and the Holy Spirit lives and reigns, one God, for ever and ever.",
+  "date": "August 6"
+ },
+ "hd_mary": {
+  "name": "Saint Mary the Virgin",
+  "text": "O God, you have taken to yourself the blessed Virgin Mary, mother of your incarnate Son: Grant that we, who have been redeemed by his blood, may share with her the glory of your eternal kingdom; through Jesus Christ our Lord, who lives and reigns with you, in the unity of the Holy Spirit, one God, now and for ever.",
+  "date": "August 15"
+ },
+ "hd_bartholomew": {
+  "name": "Saint Bartholomew",
+  "text": "Almighty and everlasting God, you gave your apostle Bartholomew grace truly to believe and to preach your Word: Grant that your Church may love what he believed and preach what he taught; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever.",
+  "date": "August 24"
+ },
+ "hd_holyCross": {
+  "name": "Holy Cross Day",
+  "text": "Almighty God, whose Son our Savior Jesus Christ was lifted high upon the Cross that he might draw the whole world to himself: Mercifully grant that we, who glory in the mystery of our redemption, may have grace to take up our cross and follow him; who lives and reigns with you and the Holy Spirit, one God, in glory everlasting.",
+  "date": "September 14"
+ },
+ "hd_matthew": {
+  "name": "Saint Matthew",
+  "text": "Lord Jesus, you called Matthew from collecting taxes to become your apostle and evangelist: Grant us the grace to forsake all covetous desires and inordinate love of riches, that we may follow you as he did and proclaim to the world around us the good news of your salvation; for with the Father and the Holy Spirit you live and reign, one God, now and for ever.",
+  "date": "September 21"
+ },
+ "hd_michael": {
+  "name": "Holy Michael and All Angels",
+  "text": "Everlasting God, you have ordained and constituted in a wonderful order the ministries of angels and mortals: Mercifully grant that, as your holy angels always serve and worship you in heaven, so by your appointment they may help and defend us here on earth; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, for ever and ever.",
+  "date": "September 29"
+ },
+ "hd_luke": {
+  "name": "Saint Luke",
+  "text": "Almighty God, you called your servant Luke to be an evangelist and physician of the soul: Grant that, by the wholesome medicine of the doctrine he taught, all the diseases of our souls may be healed; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever.",
+  "date": "October 18"
+ },
+ "hd_jamesJerusalem": {
+  "name": "Saint James of Jerusalem",
+  "text": "Grant, O God, that, following the example of your apostle James the Just, kinsman of our Lord, your Church may give itself continually to prayer and to the reconciliation of all who are at variance and enmity; through Jesus Christ our Lord, who lives and reigns with you and the Holy Spirit, one God, now and for ever.",
+  "date": "October 23"
+ },
+ "hd_simonJude": {
+  "name": "Saint Simon and Saint Jude",
+  "text": "Grant, O God, that as your apostles Simon and Jude were faithful and zealous in their mission, so we may with ardent devotion make known the love and mercy of our Lord and Savior Jesus Christ; who lives and reigns with you and the Holy Spirit, one God, for ever and ever.",
+  "date": "October 28"
  }
 };
